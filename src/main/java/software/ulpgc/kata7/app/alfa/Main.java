@@ -1,9 +1,9 @@
-package software.ulpgc.kata6.app.alfa;
+package software.ulpgc.kata7.app.alfa;
 
-import software.ulpgc.kata6.app.*;
-import software.ulpgc.kata6.architecture.model.Movie;
-import software.ulpgc.kata6.architecture.tasks.HistogramBuilder;
-import software.ulpgc.kata6.architecture.viewmodel.Histogram;
+import software.ulpgc.kata7.app.*;
+import software.ulpgc.kata7.architecture.model.Movie;
+import software.ulpgc.kata7.architecture.tasks.HistogramBuilder;
+import software.ulpgc.kata7.architecture.viewmodel.Histogram;
 
 import java.io.File;
 import java.sql.Connection;

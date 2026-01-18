@@ -1,15 +1,14 @@
-package software.ulpgc.kata6.app.delta;
+package software.ulpgc.kata7.app.delta;
 
 import io.javalin.Javalin;
 import io.javalin.http.Context;
-import org.jetbrains.annotations.NotNull;
-import software.ulpgc.kata6.app.DatabaseRecorder;
-import software.ulpgc.kata6.app.DatabaseStore;
-import software.ulpgc.kata6.app.Deserializer;
-import software.ulpgc.kata6.app.RemoteStore;
-import software.ulpgc.kata6.architecture.model.Movie;
-import software.ulpgc.kata6.architecture.tasks.HistogramBuilder;
-import software.ulpgc.kata6.architecture.viewmodel.Histogram;
+import software.ulpgc.kata7.app.DatabaseRecorder;
+import software.ulpgc.kata7.app.DatabaseStore;
+import software.ulpgc.kata7.app.Deserializer;
+import software.ulpgc.kata7.app.RemoteStore;
+import software.ulpgc.kata7.architecture.model.Movie;
+import software.ulpgc.kata7.architecture.tasks.HistogramBuilder;
+import software.ulpgc.kata7.architecture.viewmodel.Histogram;
 
 import java.io.File;
 import java.sql.Connection;

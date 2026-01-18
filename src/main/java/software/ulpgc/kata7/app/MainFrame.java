@@ -1,11 +1,11 @@
-package software.ulpgc.kata6.app;
+package software.ulpgc.kata7.app;
 
 import org.jfree.chart.ChartFactory;
 import org.jfree.chart.ChartPanel;
 import org.jfree.chart.JFreeChart;
 import org.jfree.data.xy.XYSeries;
 import org.jfree.data.xy.XYSeriesCollection;
-import software.ulpgc.kata6.architecture.viewmodel.Histogram;
+import software.ulpgc.kata7.architecture.viewmodel.Histogram;
 
 import javax.swing.*;
 

@@ -1,7 +1,7 @@
-package software.ulpgc.kata6.app;
+package software.ulpgc.kata7.app;
 
-import software.ulpgc.kata6.architecture.io.Recorder;
-import software.ulpgc.kata6.architecture.model.Movie;
+import software.ulpgc.kata7.architecture.io.Recorder;
+import software.ulpgc.kata7.architecture.model.Movie;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
