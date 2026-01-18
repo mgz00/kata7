@@ -1,8 +1,8 @@
-package software.ulpgc.kata4.app;
+package software.ulpgc.kata5.app;
 
-import software.ulpgc.kata4.architecture.viewmodel.Histogram;
-import software.ulpgc.kata4.architecture.tasks.HistogramBuilder;
-import software.ulpgc.kata4.architecture.model.Movie;
+import software.ulpgc.kata5.architecture.viewmodel.Histogram;
+import software.ulpgc.kata5.architecture.tasks.HistogramBuilder;
+import software.ulpgc.kata5.architecture.model.Movie;
 
 import java.util.stream.Stream;
 
