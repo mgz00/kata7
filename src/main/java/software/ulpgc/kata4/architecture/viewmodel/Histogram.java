@@ -1,4 +1,4 @@
-package software.ulpgc.kata4;
+package software.ulpgc.kata4.architecture.viewmodel;
 
 import java.util.HashMap;
 import java.util.Iterator;

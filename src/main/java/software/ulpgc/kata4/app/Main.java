@@ -1,9 +1,9 @@
-package software.ulpgc.kata4;
+package software.ulpgc.kata4.app;
 
-import software.ulpgc.kata4.io.RemoteStore;
-import software.ulpgc.kata4.model.Movie;
+import software.ulpgc.kata4.architecture.viewmodel.Histogram;
+import software.ulpgc.kata4.architecture.tasks.HistogramBuilder;
+import software.ulpgc.kata4.architecture.model.Movie;
 
-import java.util.List;
 import java.util.stream.Stream;
 
 public class Main {

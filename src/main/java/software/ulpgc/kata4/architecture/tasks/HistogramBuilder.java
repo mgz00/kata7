@@ -1,9 +1,9 @@
-package software.ulpgc.kata4;
+package software.ulpgc.kata4.architecture.tasks;
 
-import software.ulpgc.kata4.model.Movie;
+import software.ulpgc.kata4.architecture.model.Movie;
+import software.ulpgc.kata4.architecture.viewmodel.Histogram;
 
 import java.util.HashMap;
-import java.util.List;
 import java.util.Map;
 import java.util.function.Function;
 import java.util.stream.Stream;

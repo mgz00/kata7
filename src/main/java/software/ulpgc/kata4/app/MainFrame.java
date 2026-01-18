@@ -1,13 +1,13 @@
-package software.ulpgc.kata4;
+package software.ulpgc.kata4.app;
 
 import org.jfree.chart.ChartFactory;
 import org.jfree.chart.ChartPanel;
 import org.jfree.chart.JFreeChart;
 import org.jfree.data.xy.XYSeries;
 import org.jfree.data.xy.XYSeriesCollection;
+import software.ulpgc.kata4.architecture.viewmodel.Histogram;
 
 import javax.swing.*;
-import java.awt.*;
 
 public class MainFrame extends JFrame {
     public static MainFrame create() {return new MainFrame();}

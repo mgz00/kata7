@@ -1,12 +1,11 @@
-package software.ulpgc.kata4.io;
+package software.ulpgc.kata4.app;
 
-import software.ulpgc.kata4.Store;
-import software.ulpgc.kata4.model.Movie;
+import software.ulpgc.kata4.architecture.io.Store;
+import software.ulpgc.kata4.architecture.model.Movie;
 
 import java.io.*;
 import java.net.URL;
 import java.net.URLConnection;
-import java.util.ArrayList;
 import java.util.function.Function;
 import java.util.stream.Stream;
 import java.util.zip.GZIPInputStream;
