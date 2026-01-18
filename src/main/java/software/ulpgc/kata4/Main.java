@@ -4,15 +4,27 @@ import software.ulpgc.kata4.io.RemoteStore;
 import software.ulpgc.kata4.model.Movie;
 
 import java.util.List;
+import java.util.stream.Stream;
 
 public class Main {
     public static void main(String[] args) {
-        MovieLoader loader = new RemoteStore(Main::fromTsv);
-        List<Movie> movies = loader.loadAll();
-        Histogram histogram = new HistogramBuilder(movies).build(m -> (m.year() / 10) * 10);
-        for(int bin: histogram){
-            System.out.println(bin + ":" + histogram.count(bin));
-        }
+        MainFrame.create()
+                .display(histogramOf(movies()))
+                .setVisible(true);
+    }
+    private static Stream<Movie> movies(){
+        return new RemoteStore(Main::fromTsv).movies()
+                .filter(m->m.year() > 1930)
+                .filter(m->m.year() < 2010);
+    }
+
+    private static Histogram histogramOf(Stream<Movie> movies){
+        return HistogramBuilder.with(movies)
+                .title("movies")
+                .x("Year")
+                .y("Count")
+                .legend("Movies")
+                .build(Movie::year);
     }
     private static Movie fromTsv(String str) {
         return fromTsv(str.split("\t"));
