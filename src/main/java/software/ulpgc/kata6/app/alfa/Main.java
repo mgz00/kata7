@@ -1,9 +1,9 @@
-package software.ulpgc.kata5.app.alfa;
+package software.ulpgc.kata6.app.alfa;
 
-import software.ulpgc.kata5.app.*;
-import software.ulpgc.kata5.architecture.model.Movie;
-import software.ulpgc.kata5.architecture.tasks.HistogramBuilder;
-import software.ulpgc.kata5.architecture.viewmodel.Histogram;
+import software.ulpgc.kata6.app.*;
+import software.ulpgc.kata6.architecture.model.Movie;
+import software.ulpgc.kata6.architecture.tasks.HistogramBuilder;
+import software.ulpgc.kata6.architecture.viewmodel.Histogram;
 
 import java.io.File;
 import java.sql.Connection;
@@ -39,7 +39,7 @@ public class Main {
 
     }
 
-    private static Connection openConnection() throws SQLException {
+    public static Connection openConnection() throws SQLException {
         Connection connection = DriverManager.getConnection("jdbc:sqlite:" + database.getAbsolutePath());
         connection.setAutoCommit(false);
         return connection;

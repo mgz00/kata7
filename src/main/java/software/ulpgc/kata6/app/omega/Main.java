@@ -1,11 +1,11 @@
-package software.ulpgc.kata5.app.omega;
+package software.ulpgc.kata6.app.omega;
 
-import software.ulpgc.kata5.app.Deserializer;
-import software.ulpgc.kata5.app.MainFrame;
-import software.ulpgc.kata5.app.RemoteStore;
-import software.ulpgc.kata5.architecture.viewmodel.Histogram;
-import software.ulpgc.kata5.architecture.tasks.HistogramBuilder;
-import software.ulpgc.kata5.architecture.model.Movie;
+import software.ulpgc.kata6.app.Deserializer;
+import software.ulpgc.kata6.app.MainFrame;
+import software.ulpgc.kata6.app.RemoteStore;
+import software.ulpgc.kata6.architecture.viewmodel.Histogram;
+import software.ulpgc.kata6.architecture.tasks.HistogramBuilder;
+import software.ulpgc.kata6.architecture.model.Movie;
 
 import java.util.stream.Stream;
 
