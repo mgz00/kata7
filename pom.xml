@@ -46,13 +46,11 @@
             <artifactId>jackson-databind</artifactId>
             <version>2.17.2</version>
         </dependency>
-
-
     </dependencies>
+
     <build>
         <finalName>${app.filename}</finalName>
         <plugins>
-
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-dependency-plugin</artifactId>
@@ -80,7 +78,8 @@
                     <archive>
                         <manifest>
                             <addClasspath>true</addClasspath>
-                            <mainClass>software.ulpgc.kata7.application.alfil.Main</mainClass>
+                            <classpathPrefix>.</classpathPrefix>
+                            <mainClass>software.ulpgc.kata7.app.alfa.Main</mainClass>
                         </manifest>
                     </archive>
                 </configuration>
@@ -102,12 +101,16 @@
                             <arguments>
                                 <argument>--name</argument>
                                 <argument>${app.filename}</argument>
+
                                 <argument>--input</argument>
                                 <argument>${project.build.directory}</argument>
+
                                 <argument>--main-jar</argument>
                                 <argument>${project.build.finalName}.jar</argument>
+
                                 <argument>--main-class</argument>
-                                <argument>software.ulpgc.kata7.application.alfil.Main</argument>
+                                <argument>software.ulpgc.kata7.app.alfa.Main</argument>
+
                                 <argument>--type</argument>
                                 <argument>app-image</argument>
                             </arguments>
@@ -116,8 +119,11 @@
                 </executions>
             </plugin>
 
+
+
         </plugins>
     </build>
+
 
 
 </project>
