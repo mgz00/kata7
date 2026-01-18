@@ -10,8 +10,9 @@ public class Main {
     public static void main(String[] args) {
         MovieLoader loader = new RemoteMovieLoader(Main::fromTsv);
         List<Movie> movies = loader.loadAll();
-        for(Movie movie: movies){
-            System.out.println(movie);
+        Histogram histogram = new HistogramBuilder(movies).build(m -> (m.year() / 10) * 10);
+        for(int bin: histogram){
+            System.out.println(bin + ":" + histogram.count(bin));
         }
     }
     private static Movie fromTsv(String str) {
