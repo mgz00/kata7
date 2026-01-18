@@ -1,4 +1,4 @@
-package software.ulpgc.kata3;
+package software.ulpgc.kata4;
 
 import java.util.HashMap;
 import java.util.Iterator;

@@ -1,6 +1,6 @@
-package software.ulpgc.kata3;
+package software.ulpgc.kata4;
 
-import software.ulpgc.kata3.model.Movie;
+import software.ulpgc.kata4.model.Movie;
 
 import java.util.List;
 import java.util.function.Function;
