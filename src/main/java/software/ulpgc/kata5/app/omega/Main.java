@@ -1,5 +1,8 @@
-package software.ulpgc.kata5.app;
+package software.ulpgc.kata5.app.omega;
 
+import software.ulpgc.kata5.app.Deserializer;
+import software.ulpgc.kata5.app.MainFrame;
+import software.ulpgc.kata5.app.RemoteStore;
 import software.ulpgc.kata5.architecture.viewmodel.Histogram;
 import software.ulpgc.kata5.architecture.tasks.HistogramBuilder;
 import software.ulpgc.kata5.architecture.model.Movie;
@@ -13,7 +16,7 @@ public class Main {
                 .setVisible(true);
     }
     private static Stream<Movie> movies(){
-        return new RemoteStore(Main::fromTsv).movies()
+        return new RemoteStore(Deserializer::fromTsv).movies()
                 .filter(m->m.year() > 1930)
                 .filter(m->m.year() < 2010);
     }
@@ -26,17 +29,4 @@ public class Main {
                 .legend("Movies")
                 .build(Movie::year);
     }
-    private static Movie fromTsv(String str) {
-        return fromTsv(str.split("\t"));
-    }
-
-    private static Movie fromTsv(String[] split) {
-        return new Movie(split[2],toInt(split[5]),toInt(split[7]));
-    }
-
-    private static int toInt(String s) {
-        if (s.equals("\\N")) return -1;
-        return Integer.parseInt(s);
-    }
-
 }
