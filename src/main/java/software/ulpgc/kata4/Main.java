@@ -1,13 +1,13 @@
 package software.ulpgc.kata4;
 
-import software.ulpgc.kata4.io.RemoteMovieLoader;
+import software.ulpgc.kata4.io.RemoteStore;
 import software.ulpgc.kata4.model.Movie;
 
 import java.util.List;
 
 public class Main {
     public static void main(String[] args) {
-        MovieLoader loader = new RemoteMovieLoader(Main::fromTsv);
+        MovieLoader loader = new RemoteStore(Main::fromTsv);
         List<Movie> movies = loader.loadAll();
         Histogram histogram = new HistogramBuilder(movies).build(m -> (m.year() / 10) * 10);
         for(int bin: histogram){
